@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Build & Packaging
+build/
+dist/
+*.spec
+
+# App runtime data
+downloads/*
+!downloads/.gitkeep
+logs/
+*.db
+*.sqlite
+*.sqlite3
+config.json
+
+# Testing & IDE
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
